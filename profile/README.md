@@ -1,12 +1,12 @@
-<!-- Placeholder art: banner.png and avatar.png will be replaced by artwork made by a member. -->
-<img src="assets/banner.png" alt="Pixel-art yosegi marquetry panels with the Yoseware kitsune in the center" width="100%">
+<!-- Logo by our artist. The yosegi panels around it are placeholders until the artist draws a full banner. -->
+<img src="assets/banner.png" alt="The Yoseware kitsune logo, a fox wrapped in teal and orange tails, over pixel-art yosegi marquetry panels" width="100%">
 
 <pre>
 <b>team-yoseware</b> @ github
 -------------------------
 kind       dev collective + webring
 from       brazil
-members    4
+members    5
 site       <a href="https://team-yoseware.github.io">team-yoseware.github.io</a>
 contact    <a href="mailto:teamyoseware@proton.me">teamyoseware@proton.me</a>
 </pre>
@@ -30,6 +30,9 @@ contact    <a href="mailto:teamyoseware@proton.me">teamyoseware@proton.me</a>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/q-joo"><img src="https://github.com/q-joo.png?size=120" width="72" alt=""><br><b>Gustavo Sodré</b></a>
+    </td>
+    <td align="center" width="160">
+      <img src="assets/logo-outline.png" width="72" alt=""><br><b>Our artist</b><br><sub>art &amp; logo</sub>
     </td>
   </tr>
 </table>

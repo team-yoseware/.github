@@ -2,8 +2,8 @@
 import re, sys
 P = 8                      # pixel size
 W, H = 160, 40             # banner in cells (1280x320)
-WOOD = [("#e9d6ae", "#8a5a36"), ("#d9b98a", "#4f3523"), ("#f1e4c8", "#a5573a"),
-        ("#cfa774", "#2f2233"), ("#e2c79b", "#6b4a2f")]
+WOOD = [("#efe3c8", "#127a6f"), ("#e6cfa2", "#6b4a2f"), ("#f3e8d0", "#e2a13c"),
+        ("#e6cfa2", "#3fb5aa"), ("#efe3c8", "#8a5a36")]
 SEAM = "#241b17"
 
 def ichimatsu(x, y): return ((x // 4) + (y // 4)) % 2
@@ -26,21 +26,13 @@ for i, pat in enumerate(PATTERNS):
             gx = i * pw + x
             cells[(gx, y)] = SEAM if x == 0 else (b if pat(x, y) else a)
 
-# center plaque for the kitsune
-px0, py0, pw_, ph_ = 60, 6, 40, 28
-for x in range(px0, px0 + pw_):
-    for y in range(py0, py0 + ph_):
-        edge = x in (px0, px0 + pw_ - 1) or y in (py0, py0 + ph_ - 1)
-        cells[(x, y)] = SEAM if edge else "#5b4334"
-
-# kitsune from logo.svg (viewBox 15 4 30 24), 1 cell per unit
-svg = open(sys.argv[1]).read()
-for fill, d in re.findall(r'fill="(#[0-9a-f]+)" d="([^"]+)"', svg):
-    for m in re.finditer(r'M(\d+) (\d+)h(\d+)v(\d+)h-\d+z', d):
-        x, y, w, h = map(int, m.groups())
-        for dx in range(w):
-            for dy in range(h):
-                cells[(px0 + 5 + x - 15 + dx, py0 + 2 + y - 4 + dy)] = fill
+# pixel disc behind the logo (cells), dark rim + cream fill
+CX, CY, R = 79.5, 19.5, 19.6
+for x in range(W):
+    for y in range(H):
+        d = ((x - CX) ** 2 + (y - CY) ** 2) ** 0.5
+        if d <= R - 1.2: cells[(x, y)] = "#f6efe0"
+        elif d <= R: cells[(x, y)] = SEAM
 
 # member colors as a thin top strip, like the 88x31 badge
 for x in range(W):
