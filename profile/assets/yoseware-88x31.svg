@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31" shape-rendering="crispEdges">
+  <rect width="88" height="31" fill="#12101c"/>
+  <rect x="0" y="0" width="22" height="3" fill="#5c82f5"/>
+  <rect x="22" y="0" width="22" height="3" fill="#24b88e"/>
+  <rect x="44" y="0" width="22" height="3" fill="#df9e26"/>
+  <rect x="66" y="0" width="22" height="3" fill="#9466f2"/>
+  <rect x="1" y="1" width="86" height="29" fill="none" stroke="#ffffff" stroke-opacity=".25"/>
+  <text x="8" y="15" font-family="monospace" font-size="9" font-weight="700" fill="#f2eef9">YOSEWARE</text>
+  <text x="8" y="25" font-family="monospace" font-size="7" fill="#c5b3ff">yosegi · ring</text>
+</svg>
